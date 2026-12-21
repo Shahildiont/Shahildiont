@@ -90,5 +90,10 @@ I'm interested in connecting with developers, engineering teams and people build
 <a href="https://linkedin.com/in/shahil-ahamed">LinkedIn</a> ·
 <a href="https://shahil-ahamed-portfolio.vercel.app/">Portfolio</a> ·
 <a href="mailto:shahilahamed36@gmail.com">Email</a>
+<br/><br/>
+
+<a href="https://github.com/Shahil-Aimwindow">
+  <img src="https://img.shields.io/badge/Office_GitHub-View_Professional_Profile-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Office GitHub" />
+</a>
 
 </div>
