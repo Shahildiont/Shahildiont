@@ -7,7 +7,7 @@
 <a href="https://shahil-ahamed.pages.dev/">
   <img src="https://img.shields.io/badge/PORTFOLIO-Visit-1f6feb?style=for-the-badge" alt="Portfolio" />
 </a>
-<a href="https://linkedin.com/in/shahil-ahamed">
+<a href="https://www.linkedin.com/in/shahil-ahamed-6aaa75287">
   <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:shahilahamed36@gmail.com">
@@ -85,4 +85,4 @@ A print-on-demand e-commerce application with a browser-based product customizer
 
 I'm interested in connecting with developers, engineering teams and people building useful products.
 
-[Send me an email](mailto:shahilahamed36@gmail.com) or [message me on LinkedIn](https://linkedin.com/in/shahil-ahamed).
+[Send me an email](mailto:shahilahamed36@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/shahil-ahamed-6aaa75287).
